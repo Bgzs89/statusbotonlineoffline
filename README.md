@@ -17,9 +17,9 @@ A lightweight Lua script for **LUCIFER** executor that monitors multiple bot ins
 
 ## Requirements
 
-- **LUCIFER** executor (Roblox)
+- **LUCIFER** executor (Growtopia)
 - Discord webhook URL
-- Internet access for HTTP requests
+- Internet access
 
 ---
 
