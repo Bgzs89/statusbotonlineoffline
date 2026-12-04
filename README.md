@@ -131,12 +131,6 @@ sleep(30000)                                      -- 30 sec poll interval
 
 ---
 
-## License
-
-GPL 3.0
-
----
-
 ## Support
 
 - **Issues**: [GitHub Issues](https://github.com/Bgzs89/statusbotonlineoffline/issues)
